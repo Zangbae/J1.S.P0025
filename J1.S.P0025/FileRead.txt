@@ -1,0 +1,9 @@
+   đây   là    ví   dụ      về   1   đoạn  văn   bản     chưa   được   chuẩn   hóa.       nó      có rất     nhiều        lỗi , sai     khoảng  trắng ;  và  cả Dấu chấm.
+
+"    Xin     chào    "   tôi   tên   là    "   long    huỳnh   "  ,  tôi   đang   học   lập trình    java  .
+
+
+tôi   muốn   chương   trình   này   chuẩn hóa:   dấu  câu ,   chữ     hoa  .    và   cả   xuống    dòng.
+
+
+hết  ví    dụ
